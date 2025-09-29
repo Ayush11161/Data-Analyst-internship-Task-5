@@ -1,56 +1,54 @@
-# Data-Analyst-internship-Task-5
-Exploratory Data Analysis (EDA) on the Titanic Dataset
-Elevate Labs - Data Analyst Internship Task 5
-1. Project Overview
-This repository contains the submission for Task 5 of the Elevate Labs Data Analyst Internship program. The project focuses on performing a comprehensive Exploratory Data Analysis (EDA) on the classic Titanic dataset to uncover insights and patterns related to passenger survival.
+# Task 5 - Exploratory Data Analysis (EDA)
 
-The primary objective was to use visual and statistical methods to understand the factors that most influenced a passenger's chance of surviving the disaster.
+This repository contains **Task 5** of the **Elevate Labs Data Analyst Internship** program.  
+The goal of this project is to perform **Exploratory Data Analysis (EDA)** on the classic **Titanic dataset** to uncover insights and patterns related to passenger survival.
 
-2. Dataset
-Source: Kaggle's Titanic: Machine Learning from Disaster competition.
+---
 
-File Used: train.csv
+## Project Overview
 
-Description: The dataset contains information about individual passengers, such as their age, sex, passenger class, and whether they survived or not.
+The primary objective was to use **visual** and **statistical** methods to explore the dataset and understand which factors most influenced a passenger's survival chances.
 
-3. Tools and Libraries
-The analysis was conducted using Python 3 within a Jupyter Notebook environment. The core libraries used for data manipulation, analysis, and visualization are:
+- **Dataset Source:** [Kaggle – Titanic: Machine Learning from Disaster](https://www.kaggle.com/c/titanic)
+- **File Used:** `train.csv`
+- **Description:** The dataset contains passenger-level information such as age, sex, passenger class, and survival status.
 
-Pandas: For data loading, cleaning, and manipulation.
+---
 
-Matplotlib: For creating foundational plots and charts.
+## Tools & Libraries Used
 
-Seaborn: For creating more advanced and aesthetically pleasing statistical visualizations.
+This analysis was conducted using **Python 3** in a **Jupyter Notebook** environment.
 
-4. Files in this Repository
-Titanic_EDA.ipynb: The Jupyter Notebook containing all the Python code, analysis, and step-by-step observations.
+- **Pandas** → Data loading, cleaning, manipulation  
+- **Matplotlib** → Foundational plotting  
+- **Seaborn** → Advanced, aesthetically pleasing statistical visualizations  
 
-titanic_eda_report.pdf: A formal PDF report summarizing the key findings and conclusions from the analysis.
+---
 
-train.csv: The dataset used for this analysis.
+## Repository Structure
 
-README.md: This file, providing an overview of the project.
+- `Titanic_EDA.ipynb` → Jupyter Notebook containing code, visualizations, and step-by-step observations  
+- `titanic_eda_report.pdf` → Formal PDF report summarizing key findings  
+- `train.csv` → Dataset used for analysis  
+- `README.md` → This file  
 
-5. Summary of Key Findings
-The EDA revealed several critical factors that influenced passenger survival:
+---
 
-Sex was a Major Factor: Females had a significantly higher survival rate (around 74%) compared to males (around 19%), aligning with the "women and children first" protocol.
+## Key Insights from the Analysis
 
-Passenger Class Mattered: First-class passengers had the highest survival rate (over 62%), while third-class passengers had the lowest (only 24%). This indicates a strong correlation between socio-economic status and survival.
+- **Sex was a major factor**  
+  - Females had a **74% survival rate** compared to **19% for males**  
+  - Reflects the "women and children first" protocol  
 
-Age Played a Role: Children had a higher chance of survival than adults, although the impact was not as strong as that of sex or class.
+- **Passenger Class mattered**  
+  - **1st Class:** Highest survival rate (**62%**)  
+  - **3rd Class:** Lowest survival rate (**24%**)  
+  - Socio-economic status strongly influenced survival  
 
-6. How to Run the Code
-To replicate this analysis, please follow these steps:
+- **Age played a role**  
+  - Children had better survival chances compared to adults  
+  - Effect was weaker than sex or class  
 
-Clone this repository to your local machine:
-
-git clone <your-repository-url>
-
-Ensure you have Jupyter Notebook and the required libraries (Pandas, Matplotlib, Seaborn) installed.
-
-Navigate to the cloned directory and launch Jupyter Notebook:
-
-jupyter notebook
-
-Open the Titanic_EDA.ipynb file to view and run the analysis.
+---
+**Author:** Ayush Rawat 
+**Date:** 25-09-2025
